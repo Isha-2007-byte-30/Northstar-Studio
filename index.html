@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Northstar Studio creates premium digital experiences for ambitious brands."
+    />
+    <title>Northstar Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home">
+          <span class="brand-mark"></span>
+          <span>Northstar Studio</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main id="home">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Premium digital strategy, design, and development</p>
+            <h1>Elevating brands with bold, modern experiences.</h1>
+            <p class="hero-text">
+              We blend strategy, storytelling, and technology to create websites that feel refined,
+              intuitive, and unforgettable.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact">Book a consultation</a>
+              <a class="btn btn-secondary" href="#work">See our work</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="card-glow"></div>
+            <h3>Launch-ready digital presence</h3>
+            <ul>
+              <li>High-converting website design</li>
+              <li>Fast performance and SEO</li>
+              <li>Flexible growth strategy</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="stats">
+          <article>
+            <strong>45+</strong>
+            <span>Launches delivered</span>
+          </article>
+          <article>
+            <strong>98%</strong>
+            <span>Client satisfaction</span>
+          </article>
+          <article>
+            <strong>4.9/5</strong>
+            <span>Average review score</span>
+          </article>
+          <article>
+            <strong>24/7</strong>
+            <span>Partnership support</span>
+          </article>
+        </section>
+
+        <section id="services" class="section">
+          <div class="section-heading">
+            <p class="eyebrow">What we do</p>
+            <h2>Services tailored for ambitious businesses.</h2>
+          </div>
+          <div class="card-grid">
+            <article class="info-card">
+              <h3>Brand Experience</h3>
+              <p>Identity systems, positioning, and messaging that look sharp and speak clearly.</p>
+            </article>
+            <article class="info-card">
+              <h3>Website Design</h3>
+              <p>Elegant one-page or multi-page websites built for clarity, trust, and conversions.</p>
+            </article>
+            <article class="info-card">
+              <h3>Growth Support</h3>
+              <p>SEO, content direction, and performance tuning to keep momentum after launch.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="about" class="section split-section">
+          <div>
+            <p class="eyebrow">Why Northstar</p>
+            <h2>A refined process that keeps your vision clear.</h2>
+            <p>
+              Every project begins with listening, strategy, and a sharp understanding of your goals.
+              We turn complexity into clean interaction and confident storytelling.
+            </p>
+          </div>
+          <div class="feature-list">
+            <div>
+              <h3>Strategy-first</h3>
+              <p>We map business goals before choosing visuals or features.</p>
+            </div>
+            <div>
+              <h3>Fast, scalable</h3>
+              <p>Modern builds are lightweight, responsive, and ready to grow.</p>
+            </div>
+            <div>
+              <h3>Human-centered</h3>
+              <p>Every decision is shaped around clarity, trust, and usability.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="work" class="section">
+          <div class="section-heading">
+            <p class="eyebrow">Selected work</p>
+            <h2>Projects designed to feel effortless and memorable.</h2>
+          </div>
+          <div class="card-grid work-grid">
+            <article class="project-card">
+              <h3>Nova Health</h3>
+              <p>Modern healthcare onboarding experience with an elevated patient journey.</p>
+            </article>
+            <article class="project-card">
+              <h3>Atelier House</h3>
+              <p>Luxury interior brand site balancing visual warmth with editorial precision.</p>
+            </article>
+            <article class="project-card">
+              <h3>Summit Labs</h3>
+              <p>Technology launch page focused on product clarity and conversion flow.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="dashboard" class="section dashboard-section">
+          <div class="section-heading">
+            <p class="eyebrow">Data-driven insights</p>
+            <h2>Order analytics dashboard powered by Python and machine learning.</h2>
+          </div>
+          <div class="dashboard-grid">
+            <article class="dashboard-card">
+              <p class="eyebrow">Model performance</p>
+              <h3 id="best-model">Loading analysis…</h3>
+              <div class="metric-row">
+                <div class="metric">
+                  <span>RMSE</span>
+                  <strong id="rmse">--</strong>
+                </div>
+                <div class="metric">
+                  <span>MAE</span>
+                  <strong id="mae">--</strong>
+                </div>
+                <div class="metric">
+                  <span>R²</span>
+                  <strong id="r2">--</strong>
+                </div>
+              </div>
+              <p id="insight" class="dashboard-insight"></p>
+            </article>
+            <article class="dashboard-card">
+              <p class="eyebrow">Key findings</p>
+              <ul id="findings-list"></ul>
+            </article>
+          </div>
+          <div class="dashboard-visuals">
+            <img src="dashboard_chart.png" alt="R² comparison chart" />
+            <img src="prediction_chart.png" alt="Actual vs predicted orders" />
+            <img src="trend_chart.png" alt="Daily order trend" />
+            <img src="weekday_chart.png" alt="Orders by day of week" />
+          </div>
+          <p class="dashboard-note">
+            The workflow is also documented in <a href="order_analysis.ipynb">order_analysis.ipynb</a> and the analysis script in <a href="analyze_orders.py">analyze_orders.py</a>.
+          </p>
+        </section>
+
+        <section id="contact" class="section contact-section">
+          <div>
+            <p class="eyebrow">Let’s build something exceptional</p>
+            <h2>Ready to bring your next idea to life?</h2>
+            <p>Share your goals and we’ll shape a thoughtful digital experience around them.</p>
+          </div>
+          <a class="btn btn-primary" href="mailto:hello@northstarstudio.com">hello@northstarstudio.com</a>
+        </section>
+      </main>
+
+      <footer>
+        <p>© <span id="year"></span> Northstar Studio. Crafted with care.</p>
+      </footer>
+    </div>
+
+    <script src="analysis_dashboard_data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
